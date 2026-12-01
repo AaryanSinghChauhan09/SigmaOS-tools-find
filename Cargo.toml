@@ -1,9 +1,9 @@
 [package]
-name = "sigmaos-tools-omafind"
+name = "sigmaos-tools-find"
 version = "0.1.0"
 edition = "2021"
 authors = ["Aaryan Singh Chauhan <aaryansinghchauhan@sigmaos.internal>"]
-description = "Local on-device semantic file search using vector similarity and lexical ranking"
-license = "MIT"
+description = "Local on-device word search using vector similarity and lexical ranking"
+license = "GPL-3.0-or-later"
 
 [dependencies]

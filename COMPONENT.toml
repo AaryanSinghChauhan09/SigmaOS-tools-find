@@ -1,9 +1,9 @@
 [component]
-name = "SigmaOS-tools-omafind"
+name = "SigmaOS-tools-find"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "tools omafind component"
+description = "tools word-search component (lexical + cosine similarity)"
 upstream = []
 
 [contract]

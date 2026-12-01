@@ -1,5 +1,5 @@
 #![forbid(unsafe_code)]
-//! SigmaOS Tools Omafind - Local semantic and lexical file search engine.
+//! SigmaOS Tools Find - Local semantic and lexical file search engine.
 
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
@@ -21,7 +21,7 @@ pub struct SearchHit {
     pub snippet: String,
 }
 
-/// Omafind search index.
+/// Tools Find search index.
 #[derive(Debug, Clone, Default)]
 pub struct SearchIndex {
     docs: Vec<SearchDocument>,
@@ -197,7 +197,7 @@ mod tests {
 
 
 #[cfg(test)]
-mod oma_find_extra_tests {
+mod tools_find_extra_tests {
     use super::*;
 
     #[test]

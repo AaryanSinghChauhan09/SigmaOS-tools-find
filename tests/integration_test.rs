@@ -1,4 +1,4 @@
-use sigmaos_tools_omafind::{SearchIndex, SearchHit};
+use sigmaos_tools_find::{SearchIndex, SearchHit};
 use std::path::PathBuf;
 
 #[test]
