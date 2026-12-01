@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-find"
 tier = 2
-stability = "scaffold"
+stability = "stable"
 language = "rust"
 description = "tools word-search component (lexical + cosine similarity)"
 upstream = []
