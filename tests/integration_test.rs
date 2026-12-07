@@ -1,12 +1,22 @@
-use sigmaos_tools_find::{SearchIndex, SearchHit};
+use sigmaos_tools_find::{SearchHit, SearchIndex};
 use std::path::PathBuf;
 
 #[test]
 fn test_multidoc_lexical_search_aaa() {
     // Arrange
     let mut index = SearchIndex::new();
-    index.index_doc("/docs/arch.md", "Architecture", "Microkernel and capability IPC design", vec![0.1, 0.2]);
-    index.index_doc("/docs/gui.md", "Desktop GUI", "Wayland compositor and Catppuccin theme", vec![0.3, 0.4]);
+    index.index_doc(
+        "/docs/arch.md",
+        "Architecture",
+        "Microkernel and capability IPC design",
+        vec![0.1, 0.2],
+    );
+    index.index_doc(
+        "/docs/gui.md",
+        "Desktop GUI",
+        "Wayland compositor and Catppuccin theme",
+        vec![0.3, 0.4],
+    );
 
     // Act
     let results = index.search_lexical("capability IPC");

@@ -195,7 +195,6 @@ mod tests {
     }
 }
 
-
 #[cfg(test)]
 mod tools_find_extra_tests {
     use super::*;
