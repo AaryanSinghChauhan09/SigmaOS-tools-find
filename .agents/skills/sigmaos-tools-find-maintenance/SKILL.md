@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-find-maintenance
-description: Maintain SigmaOS-tools-find (system): tools word-search component (lexical + cosine similarity)
+description: "Maintain SigmaOS-tools-find (system): tools word-search component (lexical + cosine similarity)"
 ---
 
 # SigmaOS-tools-find Maintenance & Parity Skill
