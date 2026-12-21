@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## CLI
+
+```
+usage: tools-find index <dir> [--db PATH] [--ext csv] [--max-bytes N]
+```
+
 ## Next milestone
 
 Hardware and runtime integration
