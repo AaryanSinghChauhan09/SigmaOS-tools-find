@@ -7,7 +7,7 @@ description = "tools word-search component (lexical + cosine similarity)"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-find"]
 depends_on = []
 
 [maturity]
