@@ -3,7 +3,7 @@ name = "sigmaos-tools-find"
 version = "0.1.0"
 edition = "2021"
 authors = ["Aaryan Singh Chauhan <aaryansinghchauhan@sigmaos.internal>"]
-description = "Local on-device word search using vector similarity and lexical ranking"
+description = "tools word-search component (lexical + cosine similarity)"
 license = "GPL-3.0-or-later"
 
 [dependencies]
