@@ -4,7 +4,7 @@ tools word-search component (lexical + cosine similarity)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-find`
 - **Maturity:** Implemented
 - **Language:** rust
 
