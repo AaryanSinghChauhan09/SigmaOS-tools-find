@@ -4,6 +4,7 @@ tier = 2
 stability = "stable"
 language = "rust"
 description = "tools word-search component (lexical + cosine similarity)"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
