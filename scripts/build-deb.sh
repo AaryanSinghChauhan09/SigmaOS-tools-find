@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: tools word-search component (lexical + cosine similarity)
- tools word-search component (lexical + cosine similarity)
+ SigmaOS component: tools word-search component (lexical + cosine similarity)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
