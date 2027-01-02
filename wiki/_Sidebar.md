@@ -1,6 +1,7 @@
 ## SigmaOS-tools-find
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tools-find — Development Plan
 - [tools-omafind_Wiki](tools-omafind_Wiki.md) — SigmaOS-tools-find Component Wiki
 
 ## Fleet
