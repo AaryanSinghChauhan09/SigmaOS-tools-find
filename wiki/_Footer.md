@@ -1,0 +1,1 @@
+**SigmaOS-tools-find** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-find) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-find/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
