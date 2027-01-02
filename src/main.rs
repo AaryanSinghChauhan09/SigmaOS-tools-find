@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! tools-find — local file search engine for SigmaOS.
 //!
 //! Usage:
